@@ -38,7 +38,7 @@ const NAV_GROUPS = [
     items: [
       { to: '/billing', label: 'Billing & invoices', icon: ReceiptText, soon: true },
       { to: '/inventory', label: 'Inventory', icon: Package, soon: true },
-      { to: '/payroll', label: 'Payroll', icon: Wallet, soon: true },
+      { to: '/payroll', label: 'Payroll', icon: Wallet, soon: false },
     ],
   },
   {

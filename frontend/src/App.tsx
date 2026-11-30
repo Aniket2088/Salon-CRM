@@ -8,6 +8,7 @@ import { AppointmentsPage } from './pages/AppointmentsPage'
 import { ComingSoonPage } from './pages/ComingSoonPage'
 import { ClientsPage } from './pages/ClientsPage'
 import { ServicesPage } from './pages/ServicesPage'
+import { PayrollPage } from './pages/PayrollPage'
 function BootScreen() {
   return (
     <div
@@ -80,6 +81,7 @@ export default function App() {
               <Route path="*" element={<Navigate to="/appointments" replace />} />
               <Route path="/clients" element={<ClientsPage />} />
               <Route path="/services" element={<ServicesPage />} />
+               <Route path="/payroll" element={<PayrollPage />} />
             </Route>
           </Routes>
         </AuthProvider>
