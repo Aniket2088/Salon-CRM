@@ -6,7 +6,7 @@ import { AppShell } from './layouts/AppShell'
 import { LoginPage } from './pages/LoginPage'
 import { AppointmentsPage } from './pages/AppointmentsPage'
 import { ComingSoonPage } from './pages/ComingSoonPage'
-
+import { ClientsPage } from './pages/ClientsPage'
 function BootScreen() {
   return (
     <div
@@ -77,6 +77,7 @@ export default function App() {
               <Route path="/appointments" element={<AppointmentsPage />} />
               <Route path="/coming-soon" element={<ComingSoonPage />} />
               <Route path="*" element={<Navigate to="/appointments" replace />} />
+              <Route path="/clients" element={<ClientsPage />} />
             </Route>
           </Routes>
         </AuthProvider>

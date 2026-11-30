@@ -1,0 +1,72 @@
+.clients-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--line-soft);
+}
+.clients-toolbar .input-icon { width: min(340px, 100%); }
+.clients-count { font-size: 12px; color: var(--muted); }
+
+.clients-scroll { overflow-x: auto; }
+.clients-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.clients-table th {
+  padding: 10px 16px;
+  text-align: left;
+  white-space: nowrap;
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted-2);
+  background: var(--gold-wash);
+}
+.clients-table td { padding: 11px 16px; border-top: 1px solid var(--line-soft); white-space: nowrap; }
+.clients-table tbody tr { cursor: pointer; }
+.clients-table tbody tr:hover { background: var(--gold-wash); }
+.clients-table .num { text-align: right; }
+.clients-name {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  font-weight: 600;
+  color: inherit;
+  cursor: pointer;
+}
+.clients-sub { font-size: 11.5px; color: var(--muted); }
+
+.clients-pager {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+  padding: 12px 16px;
+  border-top: 1px solid var(--line-soft);
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.client-history { display: grid; gap: 10px; }
+.client-visit { border: 1px solid var(--line); border-radius: 12px; padding: 12px; font-size: 12.5px; }
+.client-visit__top,
+.client-visit__foot,
+.client-visit__items li { display: flex; justify-content: space-between; gap: 10px; }
+.client-visit__top { align-items: flex-start; }
+.client-visit__meta,
+.client-visit small { font-size: 11px; color: var(--muted); }
+.client-visit__items {
+  list-style: none;
+  margin: 10px 0;
+  padding: 8px 0;
+  border-block: 1px dashed var(--line);
+  display: grid;
+  gap: 5px;
+}
+.client-visit__foot { align-items: center; flex-wrap: wrap; }
+
+@media print { .clients-page { display: none; } }
