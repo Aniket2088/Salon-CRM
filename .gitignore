@@ -1,0 +1,28 @@
+# dependencies
+node_modules/
+.pnpm-store/
+
+# builds
+dist/
+.build/
+target/
+*.jar
+*.war
+
+# runtime data
+backend/data/
+*.log
+backend-run.log
+
+# tooling
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# local env
+.env
+.env.local
+
+# TypeScript incremental build info
+*.tsbuildinfo
