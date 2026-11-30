@@ -1588,6 +1588,7 @@ a {
 }
 
 .cal-inner {
+  position: relative;
   --hour-h: 92px;
   --half-h: 46px;
   display: grid;
@@ -1753,9 +1754,11 @@ a {
 }
 
 .cal-now {
-  position: relative;
-  grid-column: 2 / -1;
-  grid-row: 2;
+  position: absolute;
+  top: 76px;
+  left: 56px;
+  right: 0;
+  height: 0;
   pointer-events: none;
   z-index: 3;
 }

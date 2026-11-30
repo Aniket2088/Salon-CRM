@@ -30,7 +30,7 @@ const NAV_GROUPS = [
       { to: '/dashboard', label: 'Overview', icon: LayoutDashboard, soon: true },
       { to: '/appointments', label: 'Appointments', icon: CalendarDays, soon: false },
       { to: '/clients', label: 'Clients', icon: Users, soon: false },
-      { to: '/services', label: 'Services & rates', icon: Sparkles, soon: true },
+      { to: '/services', label: 'Services & rates', icon: Sparkles, soon: false },
     ],
   },
   {
